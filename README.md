@@ -27,7 +27,7 @@ Link = https://cognitia-l5kh.vercel.app/
 
 ```bash
 # Clone the repository
-git clone https://github.com/sumitDev11/Cognitia.git
+git clone https://github.com/mdsohil60673/Cognitia.git
 
 # Go into the project folder
 cd Cognitia
